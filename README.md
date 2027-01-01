@@ -1,5 +1,3 @@
-# sales-etl-pipeline
-
 # Automated Sales ETL & Reporting Pipeline
 
 A Python and MySQL ETL (Extract, Transform, Load) pipeline that ingests raw CSV sales data, enforces data quality and deduplication rules, loads clean records into a normalized MySQL table using idempotent upserts, and generates category-level revenue summaries.
