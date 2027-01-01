@@ -4,7 +4,7 @@ import mysql.connector
 DB_CONFIG = {
     "host": "localhost",
     "user": "root",
-    "password": "shadu0527#",
+    "password": "YOUR_MYSQL_PASSWORD",
     "database": "retail_etl",
 }
 
