@@ -46,3 +46,10 @@ sales-etl-pipeline/
 --- Category Revenue Summary ---
 Electronics     | Orders: 4 | Units: 8 | Revenue: INR 19,200.00
 ```
+## Execution & Database Output
+
+### 1. Python ETL Terminal Output
+![ETL Terminal Output](screenshots/terminal_output.png)
+
+### 2. Cleaned Records in MySQL Workbench
+![MySQL Clean Sales Table](screenshots/result_grid.png)
